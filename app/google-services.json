@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918903053039",
+    "project_id": "proyecto-eva2-4ea62",
+    "storage_bucket": "proyecto-eva2-4ea62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918903053039:android:cf87a356bca492cfe1591a",
+        "android_client_info": {
+          "package_name": "com.example.eva2summ"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7e8NEWqZsHmCeMY7ZSvK_c-A5bURRHO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
