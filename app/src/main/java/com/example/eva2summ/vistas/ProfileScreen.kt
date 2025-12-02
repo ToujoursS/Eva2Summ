@@ -19,8 +19,7 @@ fun ProfileScreen(navController: NavController) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Perfil de Usuario") },
-                navigationIcon = {   }
+                title = { Text("Perfil de Usuario") }
             )
         }
     ) { paddingValues ->
@@ -58,18 +57,12 @@ fun ProfileScreen(navController: NavController) {
             Spacer(Modifier.height(32.dp))
 
             Button(
-                onClick = { /* TODO: Save user profile data */ navController.popBackStack() },
+                onClick = { navController.popBackStack() },
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(50.dp)
             ) {
                 Text("Guardar Cambios")
-            }
-
-            Spacer(Modifier.height(16.dp))
-
-            TextButton(onClick = { navController.popBackStack() }) {
-                Text("Volver al Menú")
             }
         }
     }

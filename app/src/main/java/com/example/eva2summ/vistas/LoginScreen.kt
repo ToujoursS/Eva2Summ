@@ -26,7 +26,7 @@ fun LoginScreen(navController: NavController, auth: FirebaseAuth) {
     // Estructura principal
     var email by rememberSaveable { mutableStateOf("") }
     var password by rememberSaveable { mutableStateOf("") }
-    var context = LocalContext.current
+    val context = LocalContext.current
 
     Box(
         modifier = Modifier
